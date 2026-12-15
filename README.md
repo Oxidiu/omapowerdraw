@@ -1,6 +1,6 @@
 # omarchy-power-widget
 
-Omarchy shell bar widget showing live system power draw (W) and the energy used since boot (kWh).
+Omarchy shell bar widget showing live system power draw (W), the energy used today (kWh) and the total for the current month. Click it for a popup with a month/year histogram.
 
 Plugin id: `oxidiu.powerdraw`
 
@@ -18,9 +18,19 @@ Update with `omarchy plugin update oxidiu.powerdraw`, remove with `omarchy plugi
 
 The first battery and the first `package-*` RAPL zone found are used. GPU power is not included.
 
-## kWh total
+## Popup
 
-The running total is kept in `$XDG_RUNTIME_DIR` (tmpfs): it survives shell restarts and resets on reboot. Right click the widget to reset it by hand. Time while the shell is stopped is not counted.
+Left click the widget:
+
+- **Show in bar:** toggle buttons (outlined in the theme accent when on) for power now, per day (today) and this month. Saved as `show` in `~/.config/omarchy/shell.json`.
+- **Totals:** today and this calendar month.
+- **Histogram:** kWh per month for the last 12 months, or per year (`chart` setting). Hover a bar for its value next to the cursor.
+
+## kWh totals
+
+Today's, the month's and the yearly totals come from daily totals persisted in `~/.local/state/oxidiu-powerdraw/daily.json` (flushed every 30 s and on exit). The day total restarts at midnight and survives shell restarts and reboots. Delete that file to start the history over. Time while the shell is stopped, and suspend gaps, are not counted.
+
+Requires `python3`.
 
 ## Development
 

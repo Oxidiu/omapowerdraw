@@ -3,5 +3,5 @@
 set -e
 dst=~/.config/omarchy/plugins/oxidiu.powerdraw
 mkdir -p "$dst"
-cp -a BarWidget.qml manifest.json sample.sh i18n "$dst"/
+cp -a BarWidget.qml manifest.json sample.py ChipButton.qml HistChart.qml i18n "$dst"/
 omarchy plugin validate "$dst"

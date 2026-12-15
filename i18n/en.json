@@ -1,6 +1,17 @@
 {
-  "tooltip": "Power now: %1 W\nSince boot: %2 kWh\nSource: %3",
-  "src.battery": "battery discharge (whole system)",
+  "title": "Power draw",
+  "tooltip": "Power now: %1 W\nToday: %2 kWh\nSource: %3",
+  "src.battery": "Battery discharge (whole system)",
   "src.rapl": "CPU package (RAPL) estimate",
-  "src.none": "no power sensor found"
+  "src.none": "No power sensor found",
+  "bar.day": "%1 kWh/day",
+  "bar.month": "%1 kWh/mo",
+  "showInBar": "Show in bar",
+  "chip.watts": "Power (W)",
+  "chip.day": "Per day",
+  "chip.month": "This month",
+  "row.day": "Today",
+  "row.month": "This month",
+  "chart.months": "Months",
+  "chart.years": "Years"
 }

@@ -1,0 +1,17 @@
+{
+  "title": "Consum de putere",
+  "tooltip": "Putere acum: %1 W\nAzi: %2 kWh\nSursă: %3",
+  "src.battery": "Descărcarea bateriei (tot sistemul)",
+  "src.rapl": "Estimare CPU package (RAPL)",
+  "src.none": "Niciun senzor de putere găsit",
+  "bar.day": "%1 kWh/zi",
+  "bar.month": "%1 kWh/lună",
+  "showInBar": "Afișat în bară",
+  "chip.watts": "Putere (W)",
+  "chip.day": "Pe zi",
+  "chip.month": "Luna aceasta",
+  "row.day": "Azi",
+  "row.month": "Luna aceasta",
+  "chart.months": "Luni",
+  "chart.years": "Ani"
+}
