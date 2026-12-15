@@ -1,0 +1,17 @@
+{
+  "title": "Consumo de energia",
+  "tooltip": "Potência atual: %1 W\nHoje: %2 kWh\nFonte: %3",
+  "src.battery": "Descarga da bateria (sistema inteiro)",
+  "src.rapl": "Estimativa do pacote da CPU (RAPL)",
+  "src.none": "Nenhum sensor de energia encontrado",
+  "bar.day": "%1 kWh/dia",
+  "bar.month": "%1 kWh/mês",
+  "showInBar": "Mostrar na barra",
+  "chip.watts": "Potência (W)",
+  "chip.day": "Por dia",
+  "chip.month": "Este mês",
+  "row.day": "Hoje",
+  "row.month": "Este mês",
+  "chart.months": "Meses",
+  "chart.years": "Anos"
+}

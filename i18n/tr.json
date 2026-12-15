@@ -1,0 +1,17 @@
+{
+  "title": "Güç tüketimi",
+  "tooltip": "Anlık güç: %1 W\nBugün: %2 kWh\nKaynak: %3",
+  "src.battery": "Pil deşarjı (tüm sistem)",
+  "src.rapl": "CPU paketi (RAPL) tahmini",
+  "src.none": "Güç sensörü bulunamadı",
+  "bar.day": "%1 kWh/gün",
+  "bar.month": "%1 kWh/ay",
+  "showInBar": "Çubukta göster",
+  "chip.watts": "Güç (W)",
+  "chip.day": "Günlük",
+  "chip.month": "Bu ay",
+  "row.day": "Bugün",
+  "row.month": "Bu ay",
+  "chart.months": "Aylar",
+  "chart.years": "Yıllar"
+}

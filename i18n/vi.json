@@ -1,0 +1,17 @@
+{
+  "title": "Mức tiêu thụ điện",
+  "tooltip": "Công suất hiện tại: %1 W\nHôm nay: %2 kWh\nNguồn: %3",
+  "src.battery": "Pin xả (toàn hệ thống)",
+  "src.rapl": "Ước tính gói CPU (RAPL)",
+  "src.none": "Không tìm thấy cảm biến công suất",
+  "bar.day": "%1 kWh/ngày",
+  "bar.month": "%1 kWh/tháng",
+  "showInBar": "Hiển thị trên thanh",
+  "chip.watts": "Công suất (W)",
+  "chip.day": "Theo ngày",
+  "chip.month": "Tháng này",
+  "row.day": "Hôm nay",
+  "row.month": "Tháng này",
+  "chart.months": "Tháng",
+  "chart.years": "Năm"
+}

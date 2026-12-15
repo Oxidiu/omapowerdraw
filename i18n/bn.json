@@ -1,0 +1,17 @@
+{
+  "title": "বিদ্যুৎ ব্যবহার",
+  "tooltip": "এখনকার ক্ষমতা: %1 W\nআজ: %2 kWh\nউৎস: %3",
+  "src.battery": "ব্যাটারি ডিসচার্জ (পুরো সিস্টেম)",
+  "src.rapl": "CPU প্যাকেজের (RAPL) আনুমানিক মান",
+  "src.none": "কোনো পাওয়ার সেন্সর পাওয়া যায়নি",
+  "bar.day": "%1 kWh/দিন",
+  "bar.month": "%1 kWh/মাস",
+  "showInBar": "বারে দেখান",
+  "chip.watts": "ক্ষমতা (W)",
+  "chip.day": "প্রতিদিন",
+  "chip.month": "এই মাস",
+  "row.day": "আজ",
+  "row.month": "এই মাস",
+  "chart.months": "মাস",
+  "chart.years": "বছর"
+}

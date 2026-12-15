@@ -1,0 +1,17 @@
+{
+  "title": "Stromverbrauch",
+  "tooltip": "Aktuelle Leistung: %1 W\nHeute: %2 kWh\nQuelle: %3",
+  "src.battery": "Akkuentladung (gesamtes System)",
+  "src.rapl": "Schätzung für das CPU-Paket (RAPL)",
+  "src.none": "Kein Leistungssensor gefunden",
+  "bar.day": "%1 kWh/Tag",
+  "bar.month": "%1 kWh/Monat",
+  "showInBar": "In der Leiste anzeigen",
+  "chip.watts": "Leistung (W)",
+  "chip.day": "Pro Tag",
+  "chip.month": "Dieser Monat",
+  "row.day": "Heute",
+  "row.month": "Dieser Monat",
+  "chart.months": "Monate",
+  "chart.years": "Jahre"
+}

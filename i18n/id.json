@@ -1,0 +1,17 @@
+{
+  "title": "Konsumsi daya",
+  "tooltip": "Daya saat ini: %1 W\nHari ini: %2 kWh\nSumber: %3",
+  "src.battery": "Pengosongan baterai (seluruh sistem)",
+  "src.rapl": "Perkiraan paket CPU (RAPL)",
+  "src.none": "Sensor daya tidak ditemukan",
+  "bar.day": "%1 kWh/hari",
+  "bar.month": "%1 kWh/bulan",
+  "showInBar": "Tampilkan di bilah",
+  "chip.watts": "Daya (W)",
+  "chip.day": "Per hari",
+  "chip.month": "Bulan ini",
+  "row.day": "Hari ini",
+  "row.month": "Bulan ini",
+  "chart.months": "Bulan",
+  "chart.years": "Tahun"
+}

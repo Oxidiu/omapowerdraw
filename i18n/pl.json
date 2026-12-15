@@ -1,0 +1,17 @@
+{
+  "title": "Pobór mocy",
+  "tooltip": "Aktualna moc: %1 W\nDziś: %2 kWh\nŹródło: %3",
+  "src.battery": "Rozładowanie baterii (cały system)",
+  "src.rapl": "Szacunek dla pakietu CPU (RAPL)",
+  "src.none": "Nie znaleziono czujnika mocy",
+  "bar.day": "%1 kWh/dzień",
+  "bar.month": "%1 kWh/mies.",
+  "showInBar": "Pokaż na pasku",
+  "chip.watts": "Moc (W)",
+  "chip.day": "Dziennie",
+  "chip.month": "Ten miesiąc",
+  "row.day": "Dziś",
+  "row.month": "Ten miesiąc",
+  "chart.months": "Miesiące",
+  "chart.years": "Lata"
+}

@@ -1,0 +1,17 @@
+{
+  "title": "전력 소비",
+  "tooltip": "현재 전력: %1 W\n오늘: %2 kWh\n출처: %3",
+  "src.battery": "배터리 방전(시스템 전체)",
+  "src.rapl": "CPU 패키지(RAPL) 추정값",
+  "src.none": "전력 센서를 찾을 수 없음",
+  "bar.day": "%1 kWh/일",
+  "bar.month": "%1 kWh/월",
+  "showInBar": "바에 표시",
+  "chip.watts": "전력 (W)",
+  "chip.day": "일별",
+  "chip.month": "이번 달",
+  "row.day": "오늘",
+  "row.month": "이번 달",
+  "chart.months": "월별",
+  "chart.years": "연도별"
+}

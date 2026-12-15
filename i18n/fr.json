@@ -1,0 +1,17 @@
+{
+  "title": "Consommation électrique",
+  "tooltip": "Puissance actuelle : %1 W\nAujourd’hui : %2 kWh\nSource : %3",
+  "src.battery": "Décharge de la batterie (système entier)",
+  "src.rapl": "Estimation du package CPU (RAPL)",
+  "src.none": "Aucun capteur de puissance trouvé",
+  "bar.day": "%1 kWh/jour",
+  "bar.month": "%1 kWh/mois",
+  "showInBar": "Afficher dans la barre",
+  "chip.watts": "Puissance (W)",
+  "chip.day": "Par jour",
+  "chip.month": "Ce mois-ci",
+  "row.day": "Aujourd’hui",
+  "row.month": "Ce mois-ci",
+  "chart.months": "Mois",
+  "chart.years": "Années"
+}

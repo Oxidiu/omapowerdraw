@@ -40,6 +40,10 @@ Today's, the month's and the yearly totals come from daily totals persisted in `
 
 Requires `python3`.
 
+## Languages
+
+English, Romanian, Chinese (Simplified), Spanish (Mexico), Hindi, Arabic, Portuguese (Brazil), Bengali, Russian, Japanese, French, German, Korean, Turkish, Italian, Vietnamese, Indonesian, Urdu, Polish, Persian, Ukrainian and Dutch. The widget follows the Omarchy language (`omarchy language <code>`); other languages fall back to English. To add one, copy `i18n/en.json` to `i18n/<code>.json` (codes as in Omarchy's `locales.json`) and translate the values.
+
 ## Development
 
     ./install.sh    # copies the files into ~/.config/omarchy/plugins/oxidiu.powerdraw and validates them

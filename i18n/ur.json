@@ -1,0 +1,17 @@
+{
+  "title": "بجلی کی کھپت",
+  "tooltip": "موجودہ طاقت: %1 W\nآج: %2 kWh\nذریعہ: %3",
+  "src.battery": "بیٹری ڈسچارج (پورا سسٹم)",
+  "src.rapl": "CPU پیکج (RAPL) کا تخمینہ",
+  "src.none": "کوئی پاور سینسر نہیں ملا",
+  "bar.day": "%1 kWh/دن",
+  "bar.month": "%1 kWh/ماہ",
+  "showInBar": "بار میں دکھائیں",
+  "chip.watts": "طاقت (W)",
+  "chip.day": "روزانہ",
+  "chip.month": "اس ماہ",
+  "row.day": "آج",
+  "row.month": "اس ماہ",
+  "chart.months": "مہینے",
+  "chart.years": "سال"
+}

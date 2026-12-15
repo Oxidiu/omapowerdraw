@@ -1,0 +1,17 @@
+{
+  "title": "功耗",
+  "tooltip": "当前功率：%1 W\n今日：%2 kWh\n来源：%3",
+  "src.battery": "电池放电（整机）",
+  "src.rapl": "CPU 封装功率 (RAPL) 估算值",
+  "src.none": "未找到功率传感器",
+  "bar.day": "%1 kWh/日",
+  "bar.month": "%1 kWh/月",
+  "showInBar": "在状态栏中显示",
+  "chip.watts": "功率 (W)",
+  "chip.day": "每日",
+  "chip.month": "本月",
+  "row.day": "今日",
+  "row.month": "本月",
+  "chart.months": "月",
+  "chart.years": "年"
+}

@@ -1,0 +1,17 @@
+{
+  "title": "消費電力",
+  "tooltip": "現在の電力：%1 W\n本日：%2 kWh\n取得元：%3",
+  "src.battery": "バッテリー放電（システム全体）",
+  "src.rapl": "CPU パッケージ (RAPL) の推定値",
+  "src.none": "電力センサーが見つかりません",
+  "bar.day": "%1 kWh/日",
+  "bar.month": "%1 kWh/月",
+  "showInBar": "バーに表示",
+  "chip.watts": "電力 (W)",
+  "chip.day": "日別",
+  "chip.month": "今月",
+  "row.day": "本日",
+  "row.month": "今月",
+  "chart.months": "月別",
+  "chart.years": "年別"
+}

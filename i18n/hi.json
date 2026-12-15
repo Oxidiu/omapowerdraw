@@ -1,0 +1,17 @@
+{
+  "title": "बिजली की खपत",
+  "tooltip": "अभी की शक्ति: %1 W\nआज: %2 kWh\nस्रोत: %3",
+  "src.battery": "बैटरी डिस्चार्ज (पूरा सिस्टम)",
+  "src.rapl": "CPU पैकेज (RAPL) का अनुमान",
+  "src.none": "कोई पावर सेंसर नहीं मिला",
+  "bar.day": "%1 kWh/दिन",
+  "bar.month": "%1 kWh/माह",
+  "showInBar": "बार में दिखाएँ",
+  "chip.watts": "शक्ति (W)",
+  "chip.day": "प्रति दिन",
+  "chip.month": "इस माह",
+  "row.day": "आज",
+  "row.month": "इस माह",
+  "chart.months": "महीने",
+  "chart.years": "वर्ष"
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Stroomverbruik",
+  "tooltip": "Huidig vermogen: %1 W\nVandaag: %2 kWh\nBron: %3",
+  "src.battery": "Accu-ontlading (heel systeem)",
+  "src.rapl": "Schatting voor het CPU-pakket (RAPL)",
+  "src.none": "Geen vermogenssensor gevonden",
+  "bar.day": "%1 kWh/dag",
+  "bar.month": "%1 kWh/maand",
+  "showInBar": "Tonen in de balk",
+  "chip.watts": "Vermogen (W)",
+  "chip.day": "Per dag",
+  "chip.month": "Deze maand",
+  "row.day": "Vandaag",
+  "row.month": "Deze maand",
+  "chart.months": "Maanden",
+  "chart.years": "Jaren"
+}

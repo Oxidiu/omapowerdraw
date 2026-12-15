@@ -1,0 +1,17 @@
+{
+  "title": "مصرف برق",
+  "tooltip": "توان فعلی: %1 W\nامروز: %2 kWh\nمنبع: %3",
+  "src.battery": "تخلیه باتری (کل سیستم)",
+  "src.rapl": "تخمین بسته CPU (RAPL)",
+  "src.none": "هیچ حسگر توانی پیدا نشد",
+  "bar.day": "%1 kWh/روز",
+  "bar.month": "%1 kWh/ماه",
+  "showInBar": "نمایش در نوار",
+  "chip.watts": "توان (W)",
+  "chip.day": "روزانه",
+  "chip.month": "این ماه",
+  "row.day": "امروز",
+  "row.month": "این ماه",
+  "chart.months": "ماه‌ها",
+  "chart.years": "سال‌ها"
+}
