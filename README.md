@@ -4,6 +4,14 @@ Omarchy shell bar widget showing live system power draw (W), the energy used tod
 
 Plugin id: `oxidiu.powerdraw`
 
+![The widget in the bar](docs/bar-widget.png)
+
+| Months | Years |
+| --- | --- |
+| ![Popup with the monthly histogram](docs/popup-months.png) | ![Popup with the yearly histogram](docs/popup-years.png) |
+
+*Histogram values in the screenshots are sample data.*
+
 ## Install
 
     omarchy plugin add https://github.com/Oxidiu/omarchy-power-widget.git --enable

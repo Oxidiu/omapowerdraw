@@ -97,7 +97,6 @@ Item {
       root.my = mouse.y
       root.hovered = Math.max(0, Math.min(root.entries.length - 1, Math.floor(mouse.x / root.colWidth)))
     }
-    onEntered: root.hovered = -1
     onExited: root.hovered = -1
   }
 
