@@ -1,4 +1,4 @@
-# omarchy-power-widget
+# powerdraw
 
 Omarchy shell bar widget showing live system power draw (W), the energy used today (kWh) and the total for the current month. Click it for a popup with a month/year histogram.
 
@@ -14,7 +14,7 @@ Plugin id: `oxidiu.powerdraw`
 
 ## Install
 
-    omarchy plugin add https://github.com/Oxidiu/omarchy-power-widget.git --enable
+    omarchy plugin add https://github.com/Oxidiu/powerdraw.git --enable
 
 Update with `omarchy plugin update oxidiu.powerdraw`, remove with `omarchy plugin remove oxidiu.powerdraw`.
 
