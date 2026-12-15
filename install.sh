@@ -1,0 +1,7 @@
+#!/bin/bash
+# Copy the plugin into the Omarchy plugins dir (symlinks are rejected by the validator).
+set -e
+dst=~/.config/omarchy/plugins/oxidiu.powerdraw
+mkdir -p "$dst"
+cp -a BarWidget.qml manifest.json sample.sh i18n "$dst"/
+omarchy plugin validate "$dst"

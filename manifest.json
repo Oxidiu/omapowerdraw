@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "oxidiu.powerdraw",
+  "name": "Power Draw",
+  "version": "1.0.0",
+  "author": "oxidiu",
+  "description": "System power draw in W and energy used since boot in kWh",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "BarWidget.qml" },
+  "barWidget": { "displayName": "Power Draw", "description": "Watts now and kWh since boot", "category": "System", "allowMultiple": false, "defaultSection": "centerEnd" }
+}

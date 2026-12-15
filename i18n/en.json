@@ -1,0 +1,1 @@
+{ "tooltip": "Power now: %1 W\nSince boot: %2 kWh\nSource: %3", "src.battery": "battery discharge (whole system)", "src.rapl": "CPU package (RAPL) estimate" }
