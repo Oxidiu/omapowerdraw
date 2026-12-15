@@ -28,7 +28,7 @@ BarWidget {
         var j = parseFloat(p[2])
         if (!isNaN(j)) root.joules = j
         root.watts = w
-        root.source = p[1] === "battery" ? "battery" : "rapl"
+        root.source = (p[1] === "battery" || p[1] === "none") ? p[1] : "rapl"
       }
     }
   }
