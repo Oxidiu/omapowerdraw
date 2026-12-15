@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Power sampler for the oxidiu.powerdraw bar widget.
+"""Power sampler for the oxidiu.omapowerdraw bar widget.
 
 Every 2 s prints  "<watts> <source> <today_joules> <month_joules>".
 Every 30 s (and at start) also prints "hist <json>" with kWh per month for the

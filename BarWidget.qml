@@ -6,7 +6,7 @@ import qs.Commons as Commons
 
 BarWidget {
   id: root
-  moduleName: "oxidiu.powerdraw"
+  moduleName: "oxidiu.omapowerdraw"
   implicitWidth: button.implicitWidth
   implicitHeight: button.implicitHeight
 

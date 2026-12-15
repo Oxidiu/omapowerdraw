@@ -2,7 +2,7 @@
 
 Omarchy shell bar widget showing live system power draw (W), the energy used today (kWh) and the total for the current month. Click it for a popup with a month/year histogram.
 
-Plugin id: `oxidiu.powerdraw`
+Plugin id: `oxidiu.omapowerdraw`
 
 ![The widget in the bar](docs/bar-widget.png)
 
@@ -18,8 +18,8 @@ Plugin id: `oxidiu.powerdraw`
 
 Choose where it goes on the bar when asked (it suits the section next to the clock). Afterwards:
 
-    omarchy plugin update oxidiu.powerdraw    # pull the latest version, then: omarchy restart shell
-    omarchy plugin remove oxidiu.powerdraw
+    omarchy plugin update oxidiu.omapowerdraw    # pull the latest version, then: omarchy restart shell
+    omarchy plugin remove oxidiu.omapowerdraw
 
 Omarchy does not update git plugins on its own; `omarchy update` only reloads them.
 
@@ -52,7 +52,7 @@ Today's, the month's and the yearly totals come from daily totals persisted in `
 Both are saved by the popup in the widget's entry in `~/.config/omarchy/shell.json`, and can be edited by hand:
 
 ```json
-{ "id": "oxidiu.powerdraw", "show": "watts,day,month", "chart": "months" }
+{ "id": "oxidiu.omapowerdraw", "show": "watts,day,month", "chart": "months" }
 ```
 
 - `show`: comma-separated, any of `watts`, `day`, `month` (empty shows only the icon).
@@ -66,12 +66,12 @@ English, Romanian, Chinese (Simplified), Spanish (Mexico), Hindi, Arabic, Portug
 
 Edit the files, then try them without committing:
 
-    ./install.sh    # copies the plugin into ~/.config/omarchy/plugins/oxidiu.powerdraw and validates it
+    ./install.sh    # copies the plugin into ~/.config/omarchy/plugins/oxidiu.omapowerdraw and validates it
     omarchy restart shell
 
 Symlinks are not accepted by the plugin validator, hence the copy. If you installed with `omarchy plugin add`, that directory is a git clone and `install.sh` makes it dirty; undo with `git checkout -- . && git clean -fd` there before the next `omarchy plugin update`.
 
-The repository is `omapowerdraw`; the plugin id (and so the install directory) is `oxidiu.powerdraw`.
+The repository is `omapowerdraw` and the plugin id (and so the install directory) is `oxidiu.omapowerdraw`.
 
 ## License
 
