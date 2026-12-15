@@ -13,7 +13,6 @@ BarWidget {
   property real watts: 0
   property string source: "rapl"
   property real joules: 0
-  property double lastMs: 0
 
   Translations { id: strings; directory: Qt.resolvedUrl("i18n") }
 
@@ -26,9 +25,8 @@ BarWidget {
         var p = String(line).trim().split(" ")
         var w = parseFloat(p[0])
         if (isNaN(w)) return
-        var now = Date.now()
-        if (root.lastMs > 0) root.joules += w * Math.min(now - root.lastMs, 10000) / 1000
-        root.lastMs = now
+        var j = parseFloat(p[2])
+        if (!isNaN(j)) root.joules = j
         root.watts = w
         root.source = p[1] === "battery" ? "battery" : "rapl"
       }
@@ -44,6 +42,6 @@ BarWidget {
       .arg(Commons.I18n.formatNumber(root.watts, 1))
       .arg(Commons.I18n.formatNumber(root.joules / 3.6e6, 3))
       .arg(strings.t("src." + root.source))
-    onPressed: function(mouseButton) { if (mouseButton === Qt.RightButton) root.joules = 0 }
+    onPressed: function(mouseButton) { if (mouseButton === Qt.RightButton) { root.joules = 0; root.bar.run("sh -c 'echo 0 > \"${XDG_RUNTIME_DIR:-/tmp}/oxidiu-powerdraw.joules\"'") } }
   }
 }
