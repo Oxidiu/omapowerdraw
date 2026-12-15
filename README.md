@@ -16,7 +16,14 @@ Plugin id: `oxidiu.powerdraw`
 
     omarchy plugin add https://github.com/Oxidiu/omapowerdraw.git --enable
 
-Update with `omarchy plugin update oxidiu.powerdraw`, remove with `omarchy plugin remove oxidiu.powerdraw`.
+Choose where it goes on the bar when asked (it suits the section next to the clock). Afterwards:
+
+    omarchy plugin update oxidiu.powerdraw    # pull the latest version, then: omarchy restart shell
+    omarchy plugin remove oxidiu.powerdraw
+
+Omarchy does not update git plugins on its own; `omarchy update` only reloads them.
+
+**Requirements:** `python3`, and a battery or a readable RAPL counter (see below). Nothing is sent over the network.
 
 ## How it measures
 
@@ -25,6 +32,8 @@ Update with `omarchy plugin update oxidiu.powerdraw`, remove with `omarchy plugi
 - **Neither available:** shows 0 W and the tooltip says no sensor was found.
 
 The first battery and the first `package-*` RAPL zone found are used. GPU power is not included.
+
+On some systems `/sys/class/powercap/intel-rapl:0/energy_uj` is readable by root only. If the widget shows 0 W on AC, check `cat /sys/class/powercap/intel-rapl:0/energy_uj`; the plugin never asks for root.
 
 ## Popup
 
@@ -38,7 +47,16 @@ Left click the widget:
 
 Today's, the month's and the yearly totals come from daily totals persisted in `~/.local/state/oxidiu-powerdraw/daily.json` (flushed every 30 s and on exit). The day total restarts at midnight and survives shell restarts and reboots. Delete that file to start the history over. Time while the shell is stopped, and suspend gaps, are not counted.
 
-Requires `python3`.
+## Settings
+
+Both are saved by the popup in the widget's entry in `~/.config/omarchy/shell.json`, and can be edited by hand:
+
+```json
+{ "id": "oxidiu.powerdraw", "show": "watts,day,month", "chart": "months" }
+```
+
+- `show`: comma-separated, any of `watts`, `day`, `month` (empty shows only the icon).
+- `chart`: `months` or `years`.
 
 ## Languages
 
@@ -46,9 +64,14 @@ English, Romanian, Chinese (Simplified), Spanish (Mexico), Hindi, Arabic, Portug
 
 ## Development
 
-    ./install.sh    # copies the files into ~/.config/omarchy/plugins/oxidiu.powerdraw and validates them
+Edit the files, then try them without committing:
 
-Symlinks are not accepted by the plugin validator, hence the copy.
+    ./install.sh    # copies the plugin into ~/.config/omarchy/plugins/oxidiu.powerdraw and validates it
+    omarchy restart shell
+
+Symlinks are not accepted by the plugin validator, hence the copy. If you installed with `omarchy plugin add`, that directory is a git clone and `install.sh` makes it dirty; undo with `git checkout -- . && git clean -fd` there before the next `omarchy plugin update`.
+
+The repository is `omapowerdraw`; the plugin id (and so the install directory) is `oxidiu.powerdraw`.
 
 ## License
 
