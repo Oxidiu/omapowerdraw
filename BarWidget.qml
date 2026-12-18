@@ -29,6 +29,9 @@ BarWidget {
   function isShown(key) { return shown.indexOf(key) !== -1 }
 
   readonly property string barText: {
+    // A vertical bar is narrow: a compact stack of icon, watts and unit; the
+    // rest is in the popup.
+    if (vertical) return "󱐋" + (isShown("watts") ? "\n" + Math.round(watts) + "\nW" : "")
     var parts = []
     if (isShown("watts")) parts.push(fmt(watts, 1) + " W")
     if (isShown("day")) parts.push(strings.t("bar.day").arg(fmt(kwh(dayJoules), 3)))

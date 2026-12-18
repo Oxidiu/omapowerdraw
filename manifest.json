@@ -4,8 +4,19 @@
   "name": "Power Draw",
   "version": "1.0.0",
   "author": "oxidiu",
-  "description": "System power draw in W and energy used since boot in kWh",
-  "kinds": ["bar-widget"],
-  "entryPoints": { "barWidget": "BarWidget.qml" },
-  "barWidget": { "displayName": "Power Draw", "description": "Watts now and kWh since boot", "category": "System", "allowMultiple": false, "defaultSection": "centerEnd" }
+  "license": "MIT",
+  "description": "System power draw in W, energy used per day and per month in kWh, and a monthly/yearly histogram popup.",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Power Draw",
+    "description": "Watts now, kWh today and this month, with a histogram popup.",
+    "category": "System",
+    "allowMultiple": false,
+    "defaultSection": "centerEnd"
+  }
 }
