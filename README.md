@@ -64,12 +64,12 @@ English, Romanian, Chinese (Simplified), Spanish (Mexico), Hindi, Arabic, Portug
 
 ## Development
 
-Edit the files, then try them without committing:
+Clone the repository, edit the files, then copy them into `~/.config/omarchy/plugins/oxidiu.omapowerdraw` (symlinks are not accepted by the plugin validator) and run:
 
-    ./install.sh    # copies the plugin into ~/.config/omarchy/plugins/oxidiu.omapowerdraw and validates it
+    omarchy plugin validate ~/.config/omarchy/plugins/oxidiu.omapowerdraw
     omarchy restart shell
 
-Symlinks are not accepted by the plugin validator, hence the copy. If you installed with `omarchy plugin add`, that directory is a git clone and `install.sh` makes it dirty; undo with `git checkout -- . && git clean -fd` there before the next `omarchy plugin update`.
+If you installed with `omarchy plugin add`, that directory is a git clone; undo local copies with `git checkout -- . && git clean -fd` there before the next `omarchy plugin update`.
 
 The repository is `omapowerdraw` and the plugin id (and so the install directory) is `oxidiu.omapowerdraw`.
 

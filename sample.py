@@ -11,8 +11,11 @@ Daily totals persist in $XDG_STATE_HOME/oxidiu-powerdraw/daily.json.
 import glob
 import json
 import os
+import re
 import signal
+import stat
 import sys
+import tempfile
 import time
 
 TICK = 2.0
@@ -44,21 +47,47 @@ def find_battery():
     return None
 
 
+MAX_BYTES = 1 << 20
+MAX_DAYS = 20000
+DAY_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+
+
 def load_daily():
     try:
-        with open(DAILY_FILE) as f:
-            data = json.load(f)
-        return {k: float(v) for k, v in data.items() if isinstance(k, str) and len(k) == 10}
-    except (OSError, ValueError, AttributeError):
+        fd = os.open(DAILY_FILE, os.O_RDONLY | os.O_NOFOLLOW)
+        with os.fdopen(fd, "rb") as f:
+            if not stat.S_ISREG(os.fstat(f.fileno()).st_mode):
+                return {}
+            raw = f.read(MAX_BYTES + 1)
+        if len(raw) > MAX_BYTES:
+            return {}
+        data = json.loads(raw.decode("utf-8"))
+        out = {}
+        for k, v in data.items():
+            if isinstance(k, str) and DAY_RE.match(k) and isinstance(v, (int, float)) and 0 <= v < 1e12:
+                out[k] = float(v)
+            if len(out) >= MAX_DAYS:
+                break
+        return out
+    except (OSError, ValueError, AttributeError, UnicodeDecodeError):
         return {}
 
 
 def save_daily(daily):
-    os.makedirs(STATE_DIR, exist_ok=True)
-    tmp = DAILY_FILE + ".tmp"
-    with open(tmp, "w") as f:
-        json.dump(daily, f, separators=(",", ":"))
-    os.replace(tmp, DAILY_FILE)
+    os.makedirs(STATE_DIR, mode=0o700, exist_ok=True)
+    if os.path.islink(STATE_DIR):
+        raise OSError("state dir is a symlink")
+    fd, tmp = tempfile.mkstemp(prefix="daily.", suffix=".tmp", dir=STATE_DIR)
+    try:
+        with os.fdopen(fd, "w") as f:
+            json.dump(daily, f, separators=(",", ":"))
+        os.replace(tmp, DAILY_FILE)
+    except BaseException:
+        try:
+            os.unlink(tmp)
+        except OSError:
+            pass
+        raise
 
 
 def history(daily, now):
