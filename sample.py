@@ -54,7 +54,7 @@ DAY_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
 def load_daily():
     try:
-        fd = os.open(DAILY_FILE, os.O_RDONLY | os.O_NOFOLLOW)
+        fd = os.open(DAILY_FILE, os.O_RDONLY | os.O_NOFOLLOW | os.O_NONBLOCK)
         with os.fdopen(fd, "rb") as f:
             if not stat.S_ISREG(os.fstat(f.fileno()).st_mode):
                 return {}
